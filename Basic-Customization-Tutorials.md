@@ -1,0 +1,1 @@
+This page contains all the tutorials I made for Visual Novel Maker.
